@@ -1,0 +1,170 @@
+[
+  {
+    "part": "SuitWall",
+    "vertices": 8656,
+    "triangles": 16936,
+    "materials": {
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "29 | nickel": [
+        9939891,
+        84,
+        191,
+        0,
+        0
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ],
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "37 | tide direction": [
+        16747297,
+        71,
+        8,
+        255,
+        1
+      ],
+      "34 | rescue lacquer": [
+        15886632,
+        74,
+        54,
+        0,
+        0
+      ],
+      "31 | slip white": [
+        14080972,
+        89,
+        18,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitWallHalo",
+    "vertices": 1200,
+    "triangles": 2376,
+    "materials": {
+      "37 | tide direction": [
+        16747297,
+        71,
+        8,
+        255,
+        1
+      ],
+      "29 | nickel": [
+        9939891,
+        84,
+        191,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitWallBeam",
+    "vertices": 752,
+    "triangles": 1460,
+    "materials": {
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "37 | tide direction": [
+        16747297,
+        71,
+        8,
+        255,
+        1
+      ],
+      "29 | nickel": [
+        9939891,
+        84,
+        191,
+        0,
+        0
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ],
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "34 | rescue lacquer": [
+        15886632,
+        74,
+        54,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitWallWing",
+    "vertices": 1892,
+    "triangles": 3708,
+    "materials": {
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "29 | nickel": [
+        9939891,
+        84,
+        191,
+        0,
+        0
+      ],
+      "37 | tide direction": [
+        16747297,
+        71,
+        8,
+        255,
+        1
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ],
+      "34 | rescue lacquer": [
+        15886632,
+        74,
+        54,
+        0,
+        0
+      ]
+    }
+  }
+]

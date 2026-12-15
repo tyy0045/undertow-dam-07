@@ -1,0 +1,40 @@
+# Unreal Engine and local packages
+/Binaries/
+/Intermediate/
+/DerivedDataCache/
+/Saved/
+/Dist/
+/Build/Windows/FileOpenOrder/
+**/Plugins/**/Binaries/
+**/Plugins/**/Intermediate/
+/Content/Developers/
+
+# Editor, OS, build and lock files
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.VC.db
+*.user
+*.pdb
+*.log
+*.blend[0-9]*
+__pycache__/
+*.py[cod]
+~$*
+.~lock.*
+Thumbs.db
+.DS_Store
+
+# Local credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+Config/DefaultCrypto.ini
+Config/DefaultEncryption.ini
+Config/DefaultSigning.ini

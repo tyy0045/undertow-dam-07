@@ -1,0 +1,13 @@
+* text=auto
+*.bat text eol=crlf
+*.md text eol=lf
+*.uasset binary
+*.umap binary
+*.blend binary
+*.wav binary
+*.png binary
+*.docx binary
+*.xlsx binary
+Config/DefaultEngine.ini text filter=undertow-engine
+Saved/Logs/Studio.log text filter=undertow-events
+Saved/Logs/StudioParkour.log text filter=undertow-events

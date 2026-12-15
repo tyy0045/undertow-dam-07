@@ -1,0 +1,238 @@
+[2026.12.13-00.43.08:531][  0]LogTemp: Display: UT_RULES warm/cold, thaw, recovery PASS
+[2026.12.13-00.43.08:531][  0]LogTemp: Display: UT_RULES spillway dash PASS
+[2026.12.13-00.43.08:534][  0]LogTemp: Display: UT_ART StationPier
+[2026.12.13-00.43.08:540][  0]LogTemp: Display: UT_ART StationPenstock
+[2026.12.13-00.43.08:547][  0]LogTemp: Display: UT_ART StationTruss
+[2026.12.13-00.43.08:566][  0]LogTemp: Display: UT_ART StationStator
+[2026.12.13-00.43.08:570][  0]LogTemp: Display: UT_ART StationBay
+[2026.12.13-00.43.08:584][  0]LogTemp: Display: UT_ART StationEmergency
+[2026.12.13-00.43.08:592][  0]LogTemp: Display: UT_ART StationAmbulance
+[2026.12.13-00.43.08:595][  0]LogTemp: Display: UT_ART StationStreetLamp
+[2026.12.13-00.43.08:608][  0]LogTemp: Display: UT_LAYOUT C5A.csv installed 3942
+[2026.12.13-00.43.08:610][  0]LogTemp: Display: UT_RULES two distinct contacts, idle, shield required, death/retry PASS
+[2026.12.13-00.43.08:610][  0]LogTemp: Display: UT_RULES off-axis pulse and wrong timeline rejected PASS
+[2026.12.13-00.43.08:610][  0]LogTemp: Display: UT_RULES sealed echo gate PASS
+[2026.12.13-00.43.08:610][  0]LogTemp: Display: UT_RULES first dash required PASS
+[2026.12.13-00.43.08:610][  0]LogTemp: Display: UT_RULES motor ramp jump landed x=2547.0
+[2026.12.13-00.43.08:610][  0]LogTemp: Display: UT_BRIDGE broken skip=1
+[2026.12.13-00.43.08:610][  0]LogTemp: Display: UT_RULES stair anchor, reverse view and bridge film skip PASS
+[2026.12.13-00.43.08:610][  0]LogTemp: Display: UT_CP 2.1 time=1.5 pos=X=967.000 Y=-780.000 Z=740.000
+[2026.12.13-00.43.08:610][  0]LogTemp: Display: UT_RULES physical bridge entrance, left door and E bearing PASS
+[2026.12.13-00.43.08:610][  0]LogTemp: Display: UT_CP 3.2 time=4.1 pos=X=1970.000 Y=0.000 Z=0.000
+[2026.12.13-00.43.08:610][  0]LogTemp: Display: UT_RULES warehouse free choice PASS
+[2026.12.13-00.43.08:610][  0]LogTemp: Display: UT_RULES crouch, exposure, missed jump, recovery and landing PASS
+[2026.12.13-00.43.08:616][  0]LogTemp: Display: UT_ART StationGate
+[2026.12.13-00.43.08:625][  0]LogTemp: Display: UT_LAYOUT C2A.csv installed 2351
+[2026.12.13-00.43.08:719][  1]LogTemp: Display: UT_ART StationImpeller
+[2026.12.13-00.43.08:758][  1]LogTemp: Display: UT_ART SuitDome
+[2026.12.13-00.43.08:778][  1]LogTemp: Display: UT_ART SuitPack
+[2026.12.13-00.43.08:798][  1]LogTemp: Display: UT_ART SuitRotor
+[2026.12.13-00.43.08:821][  1]LogTemp: Display: UT_ART SuitVest
+[2026.12.13-00.43.08:825][  1]LogTemp: Display: UT_ART SuitBelt
+[2026.12.13-00.43.08:827][  1]LogTemp: Display: UT_ART SuitLinerSeat
+[2026.12.13-00.43.08:830][  1]LogTemp: Display: UT_ART SuitLinerSpine
+[2026.12.13-00.43.08:833][  1]LogTemp: Display: UT_ART SuitLinerCowl
+[2026.12.13-00.43.08:835][  1]LogTemp: Display: UT_ART SuitLinerShoulder
+[2026.12.13-00.43.08:837][  1]LogTemp: Display: UT_ART SuitLinerSleeve
+[2026.12.13-00.43.08:839][  1]LogTemp: Display: UT_ART SuitLinerBellows
+[2026.12.13-00.43.08:846][  1]LogTemp: Display: UT_ART SuitArm
+[2026.12.13-00.43.08:853][  1]LogTemp: Display: UT_ART SuitCuff
+[2026.12.13-00.43.08:855][  1]LogTemp: Display: UT_ART SuitGloveL
+[2026.12.13-00.43.08:859][  1]LogTemp: Display: UT_ART SuitLeg
+[2026.12.13-00.43.08:874][  1]LogTemp: Display: UT_ART SuitShin
+[2026.12.13-00.43.08:877][  1]LogTemp: Display: UT_ART SuitBoot
+[2026.12.13-00.43.08:879][  1]LogTemp: Display: UT_ART SuitGloveR
+[2026.12.13-00.43.08:888][  1]LogTemp: Display: UT_ART SuitProjector
+[2026.12.13-00.43.09:387][ 18]LogTemp: Display: UT_CHECK 00_Title phase=0, hero=-1450,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.09:628][ 20]LogTemp: Display: UT_ART StationInspection
+[2026.12.13-00.43.09:638][ 20]LogTemp: Display: UT_ART StationGauge
+[2026.12.13-00.43.09:645][ 20]LogTemp: Display: UT_ART StationTransformer
+[2026.12.13-00.43.09:647][ 20]LogTemp: Display: UT_ART StationQuartz
+[2026.12.13-00.43.09:659][ 20]LogTemp: Display: UT_LAYOUT C1A.csv installed 2711
+[2026.12.13-00.43.09:673][ 20]LogTemp: Display: UT_ART StationRelay
+[2026.12.13-00.43.10:049][ 41]LogTemp: Display: UT_CHECK 01_Hospital phase=2, hero=-1300,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.11:130][ 90]LogTemp: Display: UT_CHECK 01_Dam phase=2, hero=-1300,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.12:438][142]LogTemp: Display: UT_TIP n=1 lesson=1 rescue=0 requested=0 左键 瞄准主继电器送电
+[2026.12.13-00.43.13:013][156]LogTemp: Display: UT_CHECK 01_Calibration phase=2, hero=-909,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.13:438][162]LogTemp: Display: UT_CHECK 01_Aim phase=3, hero=-909,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.13:442][162]LogTemp: Display: UT_TIP n=1 lesson=2 rescue=0 requested=0 F 逆行，恢复备用回路
+[2026.12.13-00.43.14:414][184]LogTemp: Display: UT_CHECK 01_Rewind phase=4, hero=-909,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.17:287][236]LogTemp: Display: UT_ART StationDeck
+[2026.12.13-00.43.17:292][236]LogTemp: Display: UT_ART StationFan
+[2026.12.13-00.43.17:304][236]LogTemp: Display: UT_ART StationHeadworks
+[2026.12.13-00.43.17:310][236]LogTemp: Display: UT_ART StationSteam
+[2026.12.13-00.43.17:310][236]LogTemp: Display: UT_CP 1.1 time=0.0 pos=X=0.000 Y=472.000 Z=0.000
+[2026.12.13-00.43.17:314][236]LogTemp: Display: UT_LAYOUT C1B.csv installed 1281
+[2026.12.13-00.43.17:322][236]LogTemp: Display: UT_ROUTE 1 entered time=8.62 batches=34
+[2026.12.13-00.43.17:327][236]LogTemp: Display: UT_SAVE verified chapter=1 route=1 act=0 frames=0
+[2026.12.13-00.43.17:331][236]LogTemp: Display: UT_ART StationBridge
+[2026.12.13-00.43.18:026][251]LogTemp: Display: UT_CHECK 01_BridgeCollapse phase=5, hero=0,472 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.19:335][270]LogTemp: Display: UT_CHECK 01_BrokenSpan phase=5, hero=0,472 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.19:811][277]LogTemp: Display: UT_CHECK 01_Motor phase=5, hero=0,472 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.20:320][282]LogTemp: Display: UT_BRIDGE broken skip=0
+[2026.12.13-00.43.20:388][283]LogTemp: Display: UT_TIP n=1 lesson=3 rescue=0 requested=0 按住 Shift 向前冲过蒸汽
+[2026.12.13-00.43.20:408][285]LogTemp: Display: UT_CHECK 01_Route_1 pos=X=0.000 Y=659.833 Z=0.000 dir=90 t=0.23
+[2026.12.13-00.43.20:878][292]LogTemp: Display: UT_CHECK 01_Stairs phase=5, hero=0,1364 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.23:769][326]LogTemp: Display: UT_TIP n=1 lesson=4 rescue=0 requested=0 空格 在橙线处起跳
+[2026.12.13-00.43.24:560][330]LogTemp: Display: UT_CHECK 01_Route_2 pos=X=1811.827 Y=2227.483 Z=288.337 dir=1 t=4.72
+[2026.12.13-00.43.25:001][335]LogTemp: Display: UT_CHECK 01_Jump phase=5, hero=2122,2231 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.25:785][340]LogTemp: Display: UT_RULES motor ramp jump landed x=2442.1
+[2026.12.13-00.43.27:577][352]LogTemp: Display: UT_CP 1.2 time=6.9 pos=X=3890.000 Y=2260.000 Z=680.000
+[2026.12.13-00.43.28:045][359]LogTemp: Display: UT_CHECK 01_Route_3 pos=X=3944.721 Y=2248.751 Z=680.000 dir=1 t=7.60
+[2026.12.13-00.43.28:518][366]LogTemp: Display: UT_CP 1.3 time=8.3 pos=X=4020.000 Y=0.000 Z=680.000
+[2026.12.13-00.43.30:386][409]LogTemp: Display: UT_CHECK 01_Route_4 pos=X=3105.664 Y=46.118 Z=680.000 dir=-179 t=12.67
+[2026.12.13-00.43.31:441][439]LogTemp: Display: UT_CHECK 01_Exit phase=5, hero=731,11 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.32:021][453]LogTemp: Display: UT_CHECK 01_Route_5 pos=X=33.529 Y=-316.192 Z=680.000 dir=-100 t=17.00
+[2026.12.13-00.43.32:810][466]LogTemp: Display: UT_ROUTE 1 clear 18.37s checkpoints=3
+[2026.12.13-00.43.33:871][474]LogTemp: Display: UT_SPLIT chapter=1 game=26.98 total=26.98 falls=0
+[2026.12.13-00.43.33:882][474]LogTemp: Display: UT_LAYOUT C2A.csv installed 2351
+[2026.12.13-00.43.33:898][474]LogTemp: Display: UT_SAVE verified chapter=2 route=0 act=0 frames=263
+[2026.12.13-00.43.33:901][474]LogTemp: Display: UT_TIP n=2 lesson=5 rescue=0 requested=0 Q 装备燃烧瓶
+[2026.12.13-00.43.34:618][480]LogTemp: Display: UT_ART SuitBottle
+[2026.12.13-00.43.37:060][499]LogTemp: Display: UT_CHECK 02_Spillway phase=9, hero=-832,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.37:862][505]LogTemp: Display: UT_TIP n=2 lesson=6 rescue=0 requested=0 按住 左键 等冰面形成再走
+[2026.12.13-00.43.37:939][508]LogTemp: Display: UT_ART IceShelf
+[2026.12.13-00.43.37:940][508]LogTemp: Display: UT_ART IceSplint
+[2026.12.13-00.43.39:765][527]LogTemp: Display: UT_CHECK 02_Ice phase=12, hero=-220,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.43.46:004][570]LogTemp: Display: UT_CP 2.1 time=0.0 pos=X=0.000 Y=0.000 Z=0.000
+[2026.12.13-00.43.46:012][570]LogTemp: Display: UT_LAYOUT C2B.csv installed 1884
+[2026.12.13-00.43.46:013][570]LogTemp: Display: UT_ROUTE 2 entered time=35.82 batches=45
+[2026.12.13-00.43.46:023][570]LogTemp: Display: UT_SAVE verified chapter=2 route=1 act=0 frames=263
+[2026.12.13-00.43.49:059][606]LogTemp: Display: UT_CHECK 02_Route_1 pos=X=1191.069 Y=676.744 Z=0.000 dir=30 t=3.58
+[2026.12.13-00.43.50:548][635]LogTemp: Display: UT_CP 2.2 time=6.5 pos=X=2640.000 Y=1500.000 Z=0.000
+[2026.12.13-00.43.54:940][673]LogTemp: Display: UT_CHECK 02_Route_2 pos=X=3340.204 Y=1010.187 Z=0.000 dir=-33 t=10.23
+[2026.12.13-00.43.59:146][711]LogTemp: Display: UT_CP 2.3 time=14.1 pos=X=4690.000 Y=0.000 Z=0.000
+[2026.12.13-00.44.02:257][771]LogTemp: Display: UT_CHECK 02_Route_3 pos=X=6315.964 Y=1301.553 Z=342.700 dir=178 t=20.05
+[2026.12.13-00.44.02:745][784]LogTemp: Display: UT_CP 2.4 time=21.4 pos=X=6220.000 Y=1490.000 Z=740.000
+[2026.12.13-00.44.06:660][844]LogTemp: Display: UT_CHECK 02_Route_4 pos=X=3848.585 Y=-758.226 Z=740.000 dir=-179 t=27.33
+[2026.12.13-00.44.06:660][844]LogTemp: Display: UT_RULES rapids sprint, dash and dispatch door via float PASS
+[2026.12.13-00.44.08:724][875]LogTemp: Display: UT_CP 2.5 time=30.4 pos=X=967.000 Y=-780.000 Z=740.000
+[2026.12.13-00.44.09:038][880]LogTemp: Display: UT_CHECK 02_Route_5 pos=X=961.718 Y=-718.076 Z=740.000 dir=150 t=30.95
+[2026.12.13-00.44.11:677][903]LogTemp: Display: UT_CHECK 02_Route_6 pos=X=281.487 Y=439.309 Z=740.000 dir=91 t=33.23
+[2026.12.13-00.44.12:865][910]LogTemp: Display: UT_ROUTE 2 clear 34.00s checkpoints=5
+[2026.12.13-00.44.13:632][918]LogTemp: Display: UT_SPLIT chapter=2 game=42.83 total=69.82 falls=0
+[2026.12.13-00.44.13:633][918]LogTemp: Display: UT_CP 3.1 time=0.0 pos=X=-1090.000 Y=0.000 Z=0.000
+[2026.12.13-00.44.13:641][918]LogTemp: Display: UT_ART StationFreight
+[2026.12.13-00.44.13:647][918]LogTemp: Display: UT_LAYOUT C3B.csv installed 1884
+[2026.12.13-00.44.13:652][918]LogTemp: Display: UT_ROUTE 3 entered time=69.82 batches=47
+[2026.12.13-00.44.13:664][918]LogTemp: Display: UT_SAVE verified chapter=3 route=1 act=0 frames=263
+[2026.12.13-00.44.13:671][918]LogTemp: Display: UT_ART StationScout
+[2026.12.13-00.44.13:672][918]LogTemp: Display: UT_ART StationRotor
+[2026.12.13-00.44.13:676][918]LogTemp: Display: UT_TIP n=3 lesson=7 rescue=0 requested=0 按住 Ctrl 蹲过巡灯
+[2026.12.13-00.44.24:099][ 14]LogTemp: Display: UT_CHECK 03_Route_1 pos=X=1645.750 Y=0.000 Z=0.000 dir=0 t=9.58
+[2026.12.13-00.44.24:566][ 15]LogTemp: Display: UT_CP 3.2 time=9.8 pos=X=1970.000 Y=0.000 Z=0.000
+[2026.12.13-00.44.29:529][ 61]LogTemp: Display: UT_CHECK 03_Route_2 pos=X=2773.647 Y=-873.757 Z=0.000 dir=-1 t=14.27
+[2026.12.13-00.44.39:637][197]LogTemp: Display: UT_CHECK 03_Route_3 pos=X=6422.527 Y=-899.970 Z=520.000 dir=-0 t=27.87
+[2026.12.13-00.44.40:355][203]LogTemp: Display: UT_CP 3.3 time=28.5 pos=X=7020.000 Y=-900.000 Z=520.000
+[2026.12.13-00.44.42:722][242]LogTemp: Display: UT_CP 3.4 time=32.4 pos=X=7910.000 Y=0.000 Z=520.000
+[2026.12.13-00.44.43:507][265]LogTemp: Display: UT_CHECK 03_Route_4 pos=X=6743.493 Y=-18.534 Z=738.603 dir=180 t=34.65
+[2026.12.13-00.44.44:331][286]LogTemp: Display: UT_CP 3.5 time=36.8 pos=X=5600.000 Y=0.000 Z=1120.000
+[2026.12.13-00.44.47:622][351]LogTemp: Display: UT_CHECK 03_Orange phase=14, hero=3333,1024 HP=100 armor=8,8 core=18
+[2026.12.13-00.44.48:234][357]LogTemp: Display: UT_CHECK 03_Route_5 pos=X=2984.566 Y=1029.987 Z=1225.417 dir=179 t=43.93
+[2026.12.13-00.44.48:461][362]LogTemp: Display: UT_CP 3.6 time=44.4 pos=X=2510.000 Y=1050.000 Z=1120.000
+[2026.12.13-00.44.53:392][416]LogTemp: Display: UT_CHECK 03_Route_6 pos=X=984.953 Y=28.427 Z=1120.000 dir=-179 t=49.77
+[2026.12.13-00.44.54:569][454]LogTemp: Display: UT_ROUTE 3 clear 53.58s checkpoints=6
+[2026.12.13-00.44.54:906][462]LogTemp: Display: UT_LAYOUT C3A.csv installed 1838
+[2026.12.13-00.44.54:918][462]LogTemp: Display: UT_SAVE verified chapter=3 route=0 act=0 frames=263
+[2026.12.13-00.44.54:925][462]LogTemp: Display: UT_ART StationIris
+[2026.12.13-00.44.55:484][474]LogTemp: Display: UT_CHECK 03_Pumps phase=15, hero=-1300,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.44.58:307][498]LogTemp: Display: UT_TIP n=3 lesson=8 rescue=0 requested=0 Shift 冲出红圈
+[2026.12.13-00.44.59:230][503]LogTemp: Display: UT_CHECK 03_Ground phase=16, hero=-450,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.00:426][514]LogTemp: Display: UT_ART StationVane
+[2026.12.13-00.45.03:391][542]LogTemp: Display: UT_CHECK 03_Swarm phase=16, hero=-420,273 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.05:576][565]LogTemp: Display: UT_CHECK 03_Wave phase=17, hero=-420,273 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.07:979][581]LogTemp: Display: UT_RULES pump red lock, wrong colour, wave dodge and both irises PASS
+[2026.12.13-00.45.09:699][617]LogTemp: Display: UT_SPLIT chapter=3 game=68.39 total=138.21 falls=0
+[2026.12.13-00.45.09:708][617]LogTemp: Display: UT_LAYOUT C4A.csv installed 1553
+[2026.12.13-00.45.09:722][617]LogTemp: Display: UT_SAVE verified chapter=4 route=0 act=0 frames=263
+[2026.12.13-00.45.09:733][617]LogTemp: Display: UT_TIP n=4 lesson=9 rescue=0 requested=0 按住 空格 举盾走过两枚金环
+[2026.12.13-00.45.09:985][627]LogTemp: Display: UT_CHECK 04_Lock phase=19, hero=-1300,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.10:304][644]LogTemp: Display: UT_ART SuitWallWing
+[2026.12.13-00.45.10:310][644]LogTemp: Display: UT_ART SuitWall
+[2026.12.13-00.45.10:312][644]LogTemp: Display: UT_ART SuitWallHalo
+[2026.12.13-00.45.10:314][644]LogTemp: Display: UT_ART SuitWallBeam
+[2026.12.13-00.45.10:520][663]LogTemp: Display: UT_CHECK 04_Trace phase=21, hero=-549,-141 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.10:872][681]LogTemp: Display: UT_TIP n=4 lesson=10 rescue=0 requested=0 F 倒放举盾路线
+[2026.12.13-00.45.10:879][682]LogTemp: Display: UT_CHECK 04_Shield phase=21, hero=-543,243 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.11:064][685]LogTemp: Display: UT_GATE contacts recorded first=0 samples=195
+[2026.12.13-00.45.11:112][689]LogTemp: Display: UT_CHECK 04_Cover phase=23, hero=-939,-18 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.11:389][699]LogTemp: Display: UT_CHECK 04_Intercept phase=23, hero=-743,269 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.11:862][723]LogTemp: Display: UT_CHECK 04_Follow phase=23, hero=-742,-95 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.12:229][742]LogTemp: Display: UT_GATE two shield catches, missed=0
+[2026.12.13-00.45.12:229][742]LogTemp: Display: UT_RULES moving shield, two catches, retained path and gate PASS
+[2026.12.13-00.45.12:229][742]LogTemp: Display: UT_CHECK 04_Echo phase=23, hero=-737,-477 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.12:888][791]LogTemp: Display: UT_CP 4.1 time=0.0 pos=X=-2245.000 Y=-1230.000 Z=0.000
+[2026.12.13-00.45.12:891][791]LogTemp: Display: UT_LAYOUT C4B.csv installed 622
+[2026.12.13-00.45.12:896][791]LogTemp: Display: UT_ROUTE 4 entered time=154.74 batches=28
+[2026.12.13-00.45.12:906][791]LogTemp: Display: UT_SAVE verified chapter=4 route=1 act=0 frames=263
+[2026.12.13-00.45.12:957][798]LogTemp: Display: UT_CHECK 04_Route_1 pos=X=-1654.683 Y=-1225.619 Z=0.000 dir=0 t=0.73
+[2026.12.13-00.45.13:504][841]LogTemp: Display: UT_CHECK 04_Route_2 pos=X=398.011 Y=-1210.386 Z=0.000 dir=70 t=5.03
+[2026.12.13-00.45.13:997][875]LogTemp: Display: UT_CHECK 04_Route_3 pos=X=1026.029 Y=255.283 Z=412.071 dir=180 t=8.47
+[2026.12.13-00.45.14:260][887]LogTemp: Display: UT_CP 4.2 time=9.6 pos=X=1026.029 Y=255.283 Z=750.000
+[2026.12.13-00.45.14:516][916]LogTemp: Display: UT_CHECK 04_Route_4 pos=X=-1302.848 Y=417.219 Z=750.000 dir=176 t=12.52
+[2026.12.13-00.45.15:145][970]LogTemp: Display: UT_CHECK 04_Route_5 pos=X=-1988.175 Y=1601.502 Z=750.000 dir=176 t=17.93
+[2026.12.13-00.45.15:334][977]LogTemp: Display: UT_CP 4.3 time=18.7 pos=X=-1990.000 Y=1650.000 Z=750.000
+[2026.12.13-00.45.15:520][998]LogTemp: Display: UT_CHECK 04_Route_6 pos=X=-3064.472 Y=332.892 Z=750.000 dir=-130 t=20.73
+[2026.12.13-00.45.15:996][ 32]LogTemp: Display: UT_ROUTE 4 clear 24.17s checkpoints=3
+[2026.12.13-00.45.16:075][ 40]LogTemp: Display: UT_SPLIT chapter=4 game=40.69 total=178.90 falls=0
+[2026.12.13-00.45.16:077][ 40]LogTemp: Display: UT_CP 5.1 time=0.0 pos=X=-160.000 Y=-1255.000 Z=680.000
+[2026.12.13-00.45.16:077][ 40]LogTemp: Display: UT_RECALL motor-hall samples=263 anchor=174
+[2026.12.13-00.45.16:081][ 40]LogTemp: Display: UT_LAYOUT C5B.csv installed 1283
+[2026.12.13-00.45.16:082][ 40]LogTemp: Display: UT_ROUTE 5 entered time=178.90 batches=35
+[2026.12.13-00.45.16:092][ 40]LogTemp: Display: UT_SAVE verified chapter=5 route=1 act=0 frames=263
+[2026.12.13-00.45.16:480][ 78]LogTemp: Display: UT_CHECK 05_Route_1 pos=X=382.445 Y=-54.350 Z=680.000 dir=0 t=3.77
+[2026.12.13-00.45.16:699][ 86]LogTemp: Display: UT_CP 5.2 time=4.6 pos=X=3427.628 Y=53.795 Z=680.000
+[2026.12.13-00.45.17:317][147]LogTemp: Display: UT_CHECK 05_Route_2 pos=X=2867.254 Y=-2171.844 Z=680.000 dir=-177 t=10.63
+[2026.12.13-00.45.17:932][196]LogTemp: Display: UT_CHECK 05_Route_3 pos=X=446.000 Y=-2323.761 Z=249.449 dir=-177 t=15.57
+[2026.12.13-00.45.18:361][229]LogTemp: Display: UT_ROUTE 5 clear 18.88s checkpoints=2
+[2026.12.13-00.45.18:443][237]LogTemp: Display: UT_LAYOUT C5A.csv installed 3942
+[2026.12.13-00.45.18:455][237]LogTemp: Display: UT_SAVE verified chapter=5 route=0 act=0 frames=263
+[2026.12.13-00.45.18:460][237]LogTemp: Display: UT_ART VaultBay
+[2026.12.13-00.45.18:461][237]LogTemp: Display: UT_ART VaultShutter
+[2026.12.13-00.45.18:468][237]LogTemp: Display: UT_ART WardenTidewheel
+[2026.12.13-00.45.18:471][237]LogTemp: Display: UT_ART WardenUndertow
+[2026.12.13-00.45.18:478][237]LogTemp: Display: UT_ART WardenMantle
+[2026.12.13-00.45.18:482][237]LogTemp: Display: UT_ART WardenRatchet
+[2026.12.13-00.45.18:485][237]LogTemp: Display: UT_ART WardenIris
+[2026.12.13-00.45.18:486][237]LogTemp: Display: UT_ART WardenShutter
+[2026.12.13-00.45.18:487][237]LogTemp: Display: UT_ART WardenActuator
+[2026.12.13-00.45.18:490][237]LogTemp: Display: UT_ART WardenBearing
+[2026.12.13-00.45.18:492][237]LogTemp: Display: UT_ART WardenWingL
+[2026.12.13-00.45.18:494][237]LogTemp: Display: UT_ART WardenFanL
+[2026.12.13-00.45.18:496][237]LogTemp: Display: UT_ART WardenWingR
+[2026.12.13-00.45.18:498][237]LogTemp: Display: UT_ART WardenFanR
+[2026.12.13-00.45.18:586][245]LogTemp: Display: UT_ART WardenSplinter
+[2026.12.13-00.45.18:730][261]LogTemp: Display: UT_CHECK 05_Warden phase=25, hero=-1090,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.19:074][281]LogTemp: Display: UT_SAVE verified chapter=5 route=0 act=1 frames=263
+[2026.12.13-00.45.19:112][287]LogTemp: Display: UT_CHECK 05_Pads phase=26, hero=-1090,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.20:127][360]LogTemp: Display: UT_CHECK 05_Record phase=26, hero=-261,336 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.20:451][377]LogTemp: Display: UT_CHECK 05_Reverse phase=27, hero=-432,400 HP=100 armor=8,2 core=18
+[2026.12.13-00.45.21:224][425]LogTemp: Display: UT_SAVE verified chapter=5 route=0 act=2 frames=263
+[2026.12.13-00.45.21:272][431]LogTemp: Display: UT_CHECK 05_Relay phase=28, hero=-462,-389 HP=100 armor=0,0 core=18
+[2026.12.13-00.45.22:431][519]LogTemp: Display: UT_CHECK 05_Fault phase=28, hero=331,-1010 HP=100 armor=0,0 core=18
+[2026.12.13-00.45.23:761][622]LogTemp: Display: UT_SAVE verified chapter=5 route=0 act=3 frames=263
+[2026.12.13-00.45.23:765][622]LogTemp: Display: UT_ART WardenRosette
+[2026.12.13-00.45.23:767][622]LogTemp: Display: UT_ART WardenQuill
+[2026.12.13-00.45.23:821][628]LogTemp: Display: UT_CHECK 05_Iris phase=29, hero=-967,-123 HP=100 armor=0,0 core=18
+[2026.12.13-00.45.24:771][698]LogTemp: Display: UT_CHECK 05_Crown phase=29, hero=-1061,99 HP=100 armor=0,0 core=18
+[2026.12.13-00.45.26:555][838]LogTemp: Display: UT_SAVE verified chapter=5 route=0 act=4 frames=263
+[2026.12.13-00.45.26:615][844]LogTemp: Display: UT_CHECK 05_Link phase=30, hero=-1174,168 HP=100 armor=0,0 core=18
+[2026.12.13-00.45.27:224][886]LogTemp: Display: UT_CHECK 05_Core phase=30, hero=-259,-553 HP=100 armor=0,0 core=18
+[2026.12.13-00.45.28:102][948]LogTemp: Display: UT_CHECK 05_Pincer phase=31, hero=-250,544 HP=100 armor=0,0 core=15
+[2026.12.13-00.45.29:527][ 55]LogTemp: Display: UT_CHECK 05_Fracture phase=32, hero=-250,-544 HP=100 armor=0,0 core=0
+[2026.12.13-00.45.30:493][135]LogTemp: Display: UT_CHECK 05_Result phase=34, hero=-250,-544 HP=100 armor=0,0 core=0
+[2026.12.13-00.45.30:660][141]LogTemp: Display: UT_TEST CAMPAIGN elapsed=282.6 stage=84.9 blocks=2 falls=0
+[2026.12.13-00.45.30:674][141]LogTemp: Display: UT_LAYOUT C5A.csv installed 3942
+[2026.12.13-00.45.30:951][165]LogTemp: Display: UT_CHECK 05_Warden phase=25, hero=-1090,0 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.32:077][246]LogTemp: Display: UT_CHECK 05_Record phase=26, hero=-261,336 HP=100 armor=8,8 core=18
+[2026.12.13-00.45.32:419][263]LogTemp: Display: UT_CHECK 05_Reverse phase=27, hero=-432,400 HP=100 armor=8,2 core=18
+[2026.12.13-00.45.34:078][387]LogTemp: Display: UT_CHECK 05_Fault phase=28, hero=331,-1010 HP=100 armor=0,0 core=18
+[2026.12.13-00.45.36:141][548]LogTemp: Display: UT_CHECK 05_Crown phase=29, hero=-1061,99 HP=100 armor=0,0 core=18
+[2026.12.13-00.45.38:299][718]LogTemp: Display: UT_CHECK 05_Core phase=30, hero=-259,-553 HP=100 armor=0,0 core=18
+[2026.12.13-00.45.39:182][779]LogTemp: Display: UT_CHECK 05_Pincer phase=31, hero=-250,544 HP=100 armor=0,0 core=15
+[2026.12.13-00.45.40:619][886]LogTemp: Display: UT_CHECK 05_Fracture phase=32, hero=-250,-544 HP=100 armor=0,0 core=0
+[2026.12.13-00.45.41:231][927]LogTemp: Display: UT_CHECK 05_Result phase=34, hero=-250,-544 HP=100 armor=0,0 core=0
+[2026.12.13-00.45.41:396][933]LogTemp: Display: UT_TEST DUET elapsed=77.5 stage=77.5 blocks=2 falls=0
+[2026.12.13-00.45.41:409][933]LogTemp: Display: UT_LAYOUT C5A.csv installed 3942
+[2026.12.13-00.45.41:410][933]LogTemp: Display: UT_RESUME chapter=5 route=0 act=4 frames=263
+[2026.12.13-00.45.41:410][933]LogTemp: Display: UT_TEST PASS

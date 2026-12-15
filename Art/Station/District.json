@@ -1,0 +1,212 @@
+[
+  {
+    "part": "StationAmbulance",
+    "vertices": 6469,
+    "triangles": 11813,
+    "materials": {
+      "Rescue Ivory": [
+        15986911,
+        82,
+        82,
+        0,
+        0
+      ],
+      "Polarised glass": [
+        1585985,
+        33,
+        122,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Retroreflective vermilion": [
+        15485232,
+        89,
+        51,
+        29,
+        0
+      ],
+      "Warm porcelain": [
+        15131341,
+        115,
+        43,
+        0,
+        0
+      ],
+      "LED letter": [
+        16709082,
+        61,
+        23,
+        250,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationStreetLamp",
+    "vertices": 1080,
+    "triangles": 2084,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Parkerised steel": [
+        5006708,
+        148,
+        112,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Wolfram lamp": [
+        16766104,
+        61,
+        23,
+        145,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationEmergency",
+    "vertices": 10372,
+    "triangles": 18818,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Retroreflective vermilion": [
+        15485232,
+        89,
+        51,
+        29,
+        0
+      ],
+      "Rescue Ivory": [
+        15986911,
+        82,
+        82,
+        0,
+        0
+      ],
+      "Polarised glass": [
+        1585985,
+        33,
+        122,
+        0,
+        0
+      ],
+      "LED letter": [
+        16709082,
+        61,
+        23,
+        250,
+        0
+      ],
+      "Wolfram lamp": [
+        16766104,
+        61,
+        23,
+        145,
+        0
+      ],
+      "Enamel • putty": [
+        11253943,
+        148,
+        46,
+        0,
+        0
+      ],
+      "Reception lights": [
+        8041916,
+        74,
+        79,
+        28,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationBay",
+    "vertices": 496,
+    "triangles": 928,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Enamel • putty": [
+        11253943,
+        148,
+        46,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ]
+    }
+  }
+]

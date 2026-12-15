@@ -1,0 +1,58 @@
+[
+  {
+    "part": "StockPanel",
+    "vertices": 24,
+    "triangles": 44,
+    "materials": {
+      "Galvanised | base": [
+        7111567,
+        99,
+        161,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StockBarrel",
+    "vertices": 216,
+    "triangles": 428,
+    "materials": {
+      "Galvanised | base": [
+        7111567,
+        99,
+        161,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StockDome",
+    "vertices": 512,
+    "triangles": 1020,
+    "materials": {
+      "Galvanised | base": [
+        7111567,
+        99,
+        161,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StockFlush",
+    "vertices": 8,
+    "triangles": 12,
+    "materials": {
+      "Galvanised | base": [
+        7111567,
+        99,
+        161,
+        0,
+        0
+      ]
+    }
+  }
+]

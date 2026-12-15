@@ -1,0 +1,128 @@
+[
+  {
+    "part": "VaultBay",
+    "vertices": 4152,
+    "triangles": 8096,
+    "materials": {
+      "Baffles": [
+        2043185,
+        130,
+        102,
+        0,
+        0
+      ],
+      "Manganese steel": [
+        4937307,
+        94,
+        161,
+        0,
+        0
+      ],
+      "Busbar": [
+        11366466,
+        94,
+        161,
+        0,
+        0
+      ],
+      "Strip | charge": [
+        14590058,
+        69,
+        51,
+        167,
+        1
+      ],
+      "Pilot | return": [
+        9816791,
+        89,
+        102,
+        71,
+        1
+      ],
+      "Ash ceramic": [
+        8490640,
+        94,
+        36,
+        0,
+        0
+      ],
+      "Bearings": [
+        11321549,
+        94,
+        199,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "VaultShutter",
+    "vertices": 1424,
+    "triangles": 2784,
+    "materials": {
+      "Manganese steel": [
+        4937307,
+        94,
+        161,
+        0,
+        0
+      ],
+      "Baffles": [
+        2043185,
+        130,
+        102,
+        0,
+        0
+      ],
+      "Busbar": [
+        11366466,
+        94,
+        161,
+        0,
+        0
+      ],
+      "Pilot | return": [
+        9816791,
+        89,
+        102,
+        71,
+        1
+      ],
+      "Ash ceramic": [
+        8490640,
+        94,
+        36,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "IceShelf",
+    "vertices": 596,
+    "triangles": 1168,
+    "materials": {
+      "Quench ice": [
+        7785181,
+        74,
+        31,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "IceSplint",
+    "vertices": 80,
+    "triangles": 156,
+    "materials": {
+      "Quench ice": [
+        7785181,
+        74,
+        31,
+        0,
+        0
+      ]
+    }
+  }
+]

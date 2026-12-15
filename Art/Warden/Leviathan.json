@@ -1,0 +1,723 @@
+[
+  {
+    "part": "WardenMantle",
+    "vertices": 13828,
+    "triangles": 26668,
+    "materials": {
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Seal  ·  Rubber": [
+        791835,
+        158,
+        23,
+        0,
+        0
+      ],
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ],
+      "07  /  Chamfer  ·  Worn nickel": [
+        11714746,
+        69,
+        184,
+        0,
+        0
+      ],
+      "07  /  Scale  ·  Verdigris": [
+        3701106,
+        158,
+        99,
+        0,
+        0
+      ],
+      "07  /  Mantle  ·  Fired enamel": [
+        14932155,
+        87,
+        36,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "WardenRatchet",
+    "vertices": 6672,
+    "triangles": 12576,
+    "materials": {
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ],
+      "07  /  Seal  ·  Rubber": [
+        791835,
+        158,
+        23,
+        0,
+        0
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ],
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Mantle  ·  Fired enamel": [
+        14932155,
+        87,
+        36,
+        0,
+        0
+      ],
+      "07  /  Phase conductor": [
+        16750137,
+        71,
+        26,
+        160,
+        1
+      ],
+      "07  /  Chamfer  ·  Worn nickel": [
+        11714746,
+        69,
+        184,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "WardenIris",
+    "vertices": 3474,
+    "triangles": 6804,
+    "materials": {
+      "07  /  Seal  ·  Rubber": [
+        791835,
+        158,
+        23,
+        0,
+        0
+      ],
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Chamfer  ·  Worn nickel": [
+        11714746,
+        69,
+        184,
+        0,
+        0
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ],
+      "07  /  Phase conductor": [
+        16750137,
+        71,
+        26,
+        160,
+        1
+      ]
+    }
+  },
+  {
+    "part": "WardenShutter",
+    "vertices": 152,
+    "triangles": 296,
+    "materials": {
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "WardenWingR",
+    "vertices": 2111,
+    "triangles": 3886,
+    "materials": {
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ],
+      "07  /  Mantle  ·  Fired enamel": [
+        14932155,
+        87,
+        36,
+        0,
+        0
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ],
+      "07  /  Chamfer  ·  Worn nickel": [
+        11714746,
+        69,
+        184,
+        0,
+        0
+      ],
+      "07  /  Seal  ·  Rubber": [
+        791835,
+        158,
+        23,
+        0,
+        0
+      ],
+      "07  /  Phase conductor": [
+        16750137,
+        71,
+        26,
+        160,
+        1
+      ],
+      "07  /  Primer  ·  Oxblood": [
+        8201750,
+        128,
+        61,
+        0,
+        0
+      ],
+      "07  /  Scale  ·  Verdigris": [
+        3701106,
+        158,
+        99,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "WardenFanR",
+    "vertices": 1216,
+    "triangles": 2292,
+    "materials": {
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Mantle  ·  Fired enamel": [
+        14932155,
+        87,
+        36,
+        0,
+        0
+      ],
+      "07  /  Seal  ·  Rubber": [
+        791835,
+        158,
+        23,
+        0,
+        0
+      ],
+      "07  /  Phase conductor": [
+        16750137,
+        71,
+        26,
+        160,
+        1
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ],
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "WardenWingL",
+    "vertices": 2111,
+    "triangles": 3886,
+    "materials": {
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ],
+      "07  /  Mantle  ·  Fired enamel": [
+        14932155,
+        87,
+        36,
+        0,
+        0
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ],
+      "07  /  Chamfer  ·  Worn nickel": [
+        11714746,
+        69,
+        184,
+        0,
+        0
+      ],
+      "07  /  Seal  ·  Rubber": [
+        791835,
+        158,
+        23,
+        0,
+        0
+      ],
+      "07  /  Phase conductor": [
+        16750137,
+        71,
+        26,
+        160,
+        1
+      ],
+      "07  /  Primer  ·  Oxblood": [
+        8201750,
+        128,
+        61,
+        0,
+        0
+      ],
+      "07  /  Scale  ·  Verdigris": [
+        3701106,
+        158,
+        99,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "WardenFanL",
+    "vertices": 1216,
+    "triangles": 2292,
+    "materials": {
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Mantle  ·  Fired enamel": [
+        14932155,
+        87,
+        36,
+        0,
+        0
+      ],
+      "07  /  Seal  ·  Rubber": [
+        791835,
+        158,
+        23,
+        0,
+        0
+      ],
+      "07  /  Phase conductor": [
+        16750137,
+        71,
+        26,
+        160,
+        1
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ],
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "WardenBearing",
+    "vertices": 3024,
+    "triangles": 5852,
+    "materials": {
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ],
+      "07  /  Seal  ·  Rubber": [
+        791835,
+        158,
+        23,
+        0,
+        0
+      ],
+      "07  /  Chamfer  ·  Worn nickel": [
+        11714746,
+        69,
+        184,
+        0,
+        0
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ],
+      "07  /  Phase conductor": [
+        16750137,
+        71,
+        26,
+        160,
+        1
+      ]
+    }
+  },
+  {
+    "part": "WardenActuator",
+    "vertices": 532,
+    "triangles": 1032,
+    "materials": {
+      "07  /  Chamfer  ·  Worn nickel": [
+        11714746,
+        69,
+        184,
+        0,
+        0
+      ],
+      "07  /  Seal  ·  Rubber": [
+        791835,
+        158,
+        23,
+        0,
+        0
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ],
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ],
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "WardenTidewheel",
+    "vertices": 12520,
+    "triangles": 23560,
+    "materials": {
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Seal  ·  Rubber": [
+        791835,
+        158,
+        23,
+        0,
+        0
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ],
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ],
+      "07  /  Chamfer  ·  Worn nickel": [
+        11714746,
+        69,
+        184,
+        0,
+        0
+      ],
+      "07  /  Scale  ·  Verdigris": [
+        3701106,
+        158,
+        99,
+        0,
+        0
+      ],
+      "07  /  Phase conductor": [
+        16750137,
+        71,
+        26,
+        160,
+        1
+      ]
+    }
+  },
+  {
+    "part": "WardenUndertow",
+    "vertices": 3680,
+    "triangles": 6640,
+    "materials": {
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Scale  ·  Verdigris": [
+        3701106,
+        158,
+        99,
+        0,
+        0
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ],
+      "07  /  Phase conductor": [
+        16750137,
+        71,
+        26,
+        160,
+        1
+      ],
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ],
+      "07  /  Chamfer  ·  Worn nickel": [
+        11714746,
+        69,
+        184,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "WardenRosette",
+    "vertices": 3936,
+    "triangles": 7584,
+    "materials": {
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Seal  ·  Rubber": [
+        791835,
+        158,
+        23,
+        0,
+        0
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ],
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ],
+      "07  /  Chamfer  ·  Worn nickel": [
+        11714746,
+        69,
+        184,
+        0,
+        0
+      ],
+      "07  /  Scale  ·  Verdigris": [
+        3701106,
+        158,
+        99,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "WardenQuill",
+    "vertices": 96,
+    "triangles": 180,
+    "materials": {
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ],
+      "07  /  Seal  ·  Rubber": [
+        791835,
+        158,
+        23,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "WardenSplinter",
+    "vertices": 88,
+    "triangles": 164,
+    "materials": {
+      "07  /  Ballast  ·  Japanned iron": [
+        2438722,
+        97,
+        138,
+        0,
+        0
+      ],
+      "07  /  Webbing  ·  Naval steel": [
+        5532024,
+        94,
+        156,
+        0,
+        0
+      ],
+      "07  /  Vein  ·  Copper": [
+        12547136,
+        82,
+        194,
+        0,
+        0
+      ]
+    }
+  }
+]

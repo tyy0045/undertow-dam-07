@@ -1,0 +1,163 @@
+[
+  {
+    "part": "SuitLinerSpine",
+    "vertices": 1864,
+    "triangles": 3604,
+    "materials": {
+      "11 | dry weave": [
+        2439491,
+        214,
+        0,
+        0,
+        0
+      ],
+      "45 | seam tape": [
+        2111297,
+        156,
+        0,
+        0,
+        0
+      ],
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "48 | twill": [
+        3361108,
+        204,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitLinerSeat",
+    "vertices": 680,
+    "triangles": 1340,
+    "materials": {
+      "11 | dry weave": [
+        2439491,
+        214,
+        0,
+        0,
+        0
+      ],
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "48 | twill": [
+        3361108,
+        204,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitLinerCowl",
+    "vertices": 840,
+    "triangles": 1648,
+    "materials": {
+      "11 | dry weave": [
+        2439491,
+        214,
+        0,
+        0,
+        0
+      ],
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitLinerShoulder",
+    "vertices": 528,
+    "triangles": 1036,
+    "materials": {
+      "11 | dry weave": [
+        2439491,
+        214,
+        0,
+        0,
+        0
+      ],
+      "45 | seam tape": [
+        2111297,
+        156,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitLinerBellows",
+    "vertices": 660,
+    "triangles": 1296,
+    "materials": {
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "45 | seam tape": [
+        2111297,
+        156,
+        0,
+        0,
+        0
+      ],
+      "48 | twill": [
+        3361108,
+        204,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitLinerSleeve",
+    "vertices": 784,
+    "triangles": 1544,
+    "materials": {
+      "11 | dry weave": [
+        2439491,
+        214,
+        0,
+        0,
+        0
+      ],
+      "48 | twill": [
+        3361108,
+        204,
+        0,
+        0,
+        0
+      ],
+      "45 | seam tape": [
+        2111297,
+        156,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+]

@@ -1,0 +1,646 @@
+[
+  {
+    "part": "SuitDome",
+    "vertices": 5588,
+    "triangles": 10716,
+    "materials": {
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ],
+      "36 | smoked visor": [
+        796470,
+        31,
+        140,
+        0,
+        0
+      ],
+      "29 | nickel": [
+        9939891,
+        84,
+        191,
+        0,
+        0
+      ],
+      "34 | rescue lacquer": [
+        15886632,
+        74,
+        54,
+        0,
+        0
+      ],
+      "31 | slip white": [
+        14080972,
+        89,
+        18,
+        0,
+        0
+      ],
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "37 | tide direction": [
+        16747297,
+        71,
+        8,
+        255,
+        1
+      ]
+    }
+  },
+  {
+    "part": "SuitPack",
+    "vertices": 7984,
+    "triangles": 15100,
+    "materials": {
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ],
+      "31 | slip white": [
+        14080972,
+        89,
+        18,
+        0,
+        0
+      ],
+      "34 | rescue lacquer": [
+        15886632,
+        74,
+        54,
+        0,
+        0
+      ],
+      "37 | tide direction": [
+        16747297,
+        71,
+        8,
+        255,
+        1
+      ],
+      "29 | nickel": [
+        9939891,
+        84,
+        191,
+        0,
+        0
+      ],
+      "27 | worn copper": [
+        12485191,
+        79,
+        196,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitRotor",
+    "vertices": 1608,
+    "triangles": 3192,
+    "materials": {
+      "37 | tide direction": [
+        16747297,
+        71,
+        8,
+        255,
+        1
+      ],
+      "29 | nickel": [
+        9939891,
+        84,
+        191,
+        0,
+        0
+      ],
+      "34 | rescue lacquer": [
+        15886632,
+        74,
+        54,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitVest",
+    "vertices": 3400,
+    "triangles": 6552,
+    "materials": {
+      "11 | dry weave": [
+        2439491,
+        214,
+        0,
+        0,
+        0
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ],
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "34 | rescue lacquer": [
+        15886632,
+        74,
+        54,
+        0,
+        0
+      ],
+      "29 | nickel": [
+        9939891,
+        84,
+        191,
+        0,
+        0
+      ],
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "31 | slip white": [
+        14080972,
+        89,
+        18,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitBelt",
+    "vertices": 1776,
+    "triangles": 3476,
+    "materials": {
+      "11 | dry weave": [
+        2439491,
+        214,
+        0,
+        0,
+        0
+      ],
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "29 | nickel": [
+        9939891,
+        84,
+        191,
+        0,
+        0
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ],
+      "34 | rescue lacquer": [
+        15886632,
+        74,
+        54,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitArm",
+    "vertices": 2212,
+    "triangles": 4348,
+    "materials": {
+      "11 | dry weave": [
+        2439491,
+        214,
+        0,
+        0,
+        0
+      ],
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ],
+      "34 | rescue lacquer": [
+        15886632,
+        74,
+        54,
+        0,
+        0
+      ],
+      "31 | slip white": [
+        14080972,
+        89,
+        18,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitCuff",
+    "vertices": 2284,
+    "triangles": 4480,
+    "materials": {
+      "11 | dry weave": [
+        2439491,
+        214,
+        0,
+        0,
+        0
+      ],
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "34 | rescue lacquer": [
+        15886632,
+        74,
+        54,
+        0,
+        0
+      ],
+      "29 | nickel": [
+        9939891,
+        84,
+        191,
+        0,
+        0
+      ],
+      "37 | tide direction": [
+        16747297,
+        71,
+        8,
+        255,
+        1
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitLeg",
+    "vertices": 1580,
+    "triangles": 3104,
+    "materials": {
+      "11 | dry weave": [
+        2439491,
+        214,
+        0,
+        0,
+        0
+      ],
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitShin",
+    "vertices": 2348,
+    "triangles": 4620,
+    "materials": {
+      "11 | dry weave": [
+        2439491,
+        214,
+        0,
+        0,
+        0
+      ],
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ],
+      "29 | nickel": [
+        9939891,
+        84,
+        191,
+        0,
+        0
+      ],
+      "34 | rescue lacquer": [
+        15886632,
+        74,
+        54,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitGloveL",
+    "vertices": 1400,
+    "triangles": 2744,
+    "materials": {
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitGloveR",
+    "vertices": 1400,
+    "triangles": 2744,
+    "materials": {
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitBoot",
+    "vertices": 1292,
+    "triangles": 2532,
+    "materials": {
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ],
+      "34 | rescue lacquer": [
+        15886632,
+        74,
+        54,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitProjector",
+    "vertices": 4936,
+    "triangles": 9592,
+    "materials": {
+      "12 | seal graphite": [
+        1121318,
+        156,
+        0,
+        0,
+        0
+      ],
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ],
+      "31 | slip white": [
+        14080972,
+        89,
+        18,
+        0,
+        0
+      ],
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "37 | tide direction": [
+        16747297,
+        71,
+        8,
+        255,
+        1
+      ],
+      "34 | rescue lacquer": [
+        15886632,
+        74,
+        54,
+        0,
+        0
+      ],
+      "29 | nickel": [
+        9939891,
+        84,
+        191,
+        0,
+        0
+      ],
+      "27 | worn copper": [
+        12485191,
+        79,
+        196,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "SuitBottle",
+    "vertices": 1440,
+    "triangles": 2716,
+    "materials": {
+      "26 | deep sea enamel": [
+        3563632,
+        77,
+        77,
+        0,
+        0
+      ],
+      "37 | tide direction": [
+        16747297,
+        71,
+        8,
+        255,
+        1
+      ],
+      "14 | graphite oxide": [
+        2506060,
+        94,
+        94,
+        0,
+        0
+      ],
+      "29 | nickel": [
+        9939891,
+        84,
+        191,
+        0,
+        0
+      ],
+      "31 | slip white": [
+        14080972,
+        89,
+        18,
+        0,
+        0
+      ]
+    }
+  }
+]

@@ -1,0 +1,1010 @@
+[
+  {
+    "part": "StationRelay",
+    "vertices": 8505,
+    "triangles": 15225,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Baked enamel • petroleum": [
+        4221049,
+        102,
+        92,
+        0,
+        0
+      ],
+      "Saffron paint": [
+        15834674,
+        120,
+        82,
+        0,
+        0
+      ],
+      "Annealed copper": [
+        11559743,
+        117,
+        128,
+        0,
+        0
+      ],
+      "Warm porcelain": [
+        15131341,
+        115,
+        43,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationGate",
+    "vertices": 5254,
+    "triangles": 9936,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Baked enamel • petroleum": [
+        4221049,
+        102,
+        92,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Annealed copper": [
+        11559743,
+        117,
+        128,
+        0,
+        0
+      ],
+      "Saffron paint": [
+        15834674,
+        120,
+        82,
+        0,
+        0
+      ],
+      "Warm porcelain": [
+        15131341,
+        115,
+        43,
+        0,
+        0
+      ],
+      "Frosted glass": [
+        13038847,
+        79,
+        36,
+        155,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationGauge",
+    "vertices": 4388,
+    "triangles": 7848,
+    "materials": {
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Warm porcelain": [
+        15131341,
+        115,
+        43,
+        0,
+        0
+      ],
+      "Baked enamel • petroleum": [
+        4221049,
+        102,
+        92,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Wolfram lamp": [
+        16766104,
+        61,
+        23,
+        145,
+        0
+      ],
+      "Industrial red": [
+        12864299,
+        148,
+        41,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationStator",
+    "vertices": 18495,
+    "triangles": 32661,
+    "materials": {
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Annealed copper": [
+        11559743,
+        117,
+        128,
+        0,
+        0
+      ],
+      "Parkerised steel": [
+        5006708,
+        148,
+        112,
+        0,
+        0
+      ],
+      "Wolfram lamp": [
+        16766104,
+        61,
+        23,
+        145,
+        0
+      ],
+      "Baked enamel • petroleum": [
+        4221049,
+        102,
+        92,
+        0,
+        0
+      ],
+      "Warm porcelain": [
+        15131341,
+        115,
+        43,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationImpeller",
+    "vertices": 5452,
+    "triangles": 10604,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Annealed copper": [
+        11559743,
+        117,
+        128,
+        0,
+        0
+      ],
+      "Baked enamel • petroleum": [
+        4221049,
+        102,
+        92,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Parkerised steel": [
+        5006708,
+        148,
+        112,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationDeck",
+    "vertices": 560,
+    "triangles": 944,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Insulated panels": [
+        2709360,
+        140,
+        66,
+        0,
+        1
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationQuartz",
+    "vertices": 352,
+    "triangles": 632,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Quartz tile": [
+        10464944,
+        166,
+        36,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationBridge",
+    "vertices": 3632,
+    "triangles": 6736,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Parkerised steel": [
+        5006708,
+        148,
+        112,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Saffron paint": [
+        15834674,
+        120,
+        82,
+        0,
+        0
+      ],
+      "Baked enamel • petroleum": [
+        4221049,
+        102,
+        92,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationSteam",
+    "vertices": 6816,
+    "triangles": 12748,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Saffron paint": [
+        15834674,
+        120,
+        82,
+        0,
+        0
+      ],
+      "Annealed copper": [
+        11559743,
+        117,
+        128,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationTransformer",
+    "vertices": 5936,
+    "triangles": 11328,
+    "materials": {
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Baked enamel • petroleum": [
+        4221049,
+        102,
+        92,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Parkerised steel": [
+        5006708,
+        148,
+        112,
+        0,
+        0
+      ],
+      "Annealed copper": [
+        11559743,
+        117,
+        128,
+        0,
+        0
+      ],
+      "Warm porcelain": [
+        15131341,
+        115,
+        43,
+        0,
+        0
+      ],
+      "Saffron paint": [
+        15834674,
+        120,
+        82,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationFan",
+    "vertices": 7504,
+    "triangles": 14008,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Baked enamel • petroleum": [
+        4221049,
+        102,
+        92,
+        0,
+        0
+      ],
+      "Parkerised steel": [
+        5006708,
+        148,
+        112,
+        0,
+        0
+      ],
+      "Frosted glass": [
+        13038847,
+        79,
+        36,
+        155,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationFreight",
+    "vertices": 10434,
+    "triangles": 19502,
+    "materials": {
+      "Insulated panels": [
+        2709360,
+        140,
+        66,
+        0,
+        1
+      ],
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Saffron paint": [
+        15834674,
+        120,
+        82,
+        0,
+        0
+      ],
+      "Warm porcelain": [
+        15131341,
+        115,
+        43,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationPenstock",
+    "vertices": 7068,
+    "triangles": 13212,
+    "materials": {
+      "Annealed copper": [
+        11559743,
+        117,
+        128,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Warm porcelain": [
+        15131341,
+        115,
+        43,
+        0,
+        0
+      ],
+      "Saffron paint": [
+        15834674,
+        120,
+        82,
+        0,
+        0
+      ],
+      "Baked enamel • petroleum": [
+        4221049,
+        102,
+        92,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationTruss",
+    "vertices": 4440,
+    "triangles": 8376,
+    "materials": {
+      "Parkerised steel": [
+        5006708,
+        148,
+        112,
+        0,
+        0
+      ],
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Annealed copper": [
+        11559743,
+        117,
+        128,
+        0,
+        0
+      ],
+      "Frosted glass": [
+        13038847,
+        79,
+        36,
+        155,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationInspection",
+    "vertices": 3010,
+    "triangles": 5492,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Annealed copper": [
+        11559743,
+        117,
+        128,
+        0,
+        0
+      ],
+      "Saffron paint": [
+        15834674,
+        120,
+        82,
+        0,
+        0
+      ],
+      "Warm porcelain": [
+        15131341,
+        115,
+        43,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationPier",
+    "vertices": 1541,
+    "triangles": 2720,
+    "materials": {
+      "Parkerised steel": [
+        5006708,
+        148,
+        112,
+        0,
+        0
+      ],
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationHeadworks",
+    "vertices": 15648,
+    "triangles": 29432,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Baked enamel • petroleum": [
+        4221049,
+        102,
+        92,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Annealed copper": [
+        11559743,
+        117,
+        128,
+        0,
+        0
+      ],
+      "Parkerised steel": [
+        5006708,
+        148,
+        112,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Saffron paint": [
+        15834674,
+        120,
+        82,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationScout",
+    "vertices": 9504,
+    "triangles": 17728,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Warm porcelain": [
+        15131341,
+        115,
+        43,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Live line": [
+        16754258,
+        69,
+        20,
+        160,
+        1
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Baked enamel • petroleum": [
+        4221049,
+        102,
+        92,
+        0,
+        0
+      ],
+      "Annealed copper": [
+        11559743,
+        117,
+        128,
+        0,
+        0
+      ],
+      "Saffron paint": [
+        15834674,
+        120,
+        82,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationRotor",
+    "vertices": 384,
+    "triangles": 704,
+    "materials": {
+      "Parkerised steel": [
+        5006708,
+        148,
+        112,
+        0,
+        0
+      ],
+      "Saffron paint": [
+        15834674,
+        120,
+        82,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationVane",
+    "vertices": 432,
+    "triangles": 820,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Annealed copper": [
+        11559743,
+        117,
+        128,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "part": "StationIris",
+    "vertices": 8304,
+    "triangles": 15256,
+    "materials": {
+      "Pickled blue steel": [
+        3163732,
+        110,
+        133,
+        0,
+        0
+      ],
+      "NBR • soot": [
+        1055778,
+        191,
+        23,
+        0,
+        0
+      ],
+      "Annealed copper": [
+        11559743,
+        117,
+        128,
+        0,
+        0
+      ],
+      "Live line": [
+        16754258,
+        69,
+        20,
+        160,
+        1
+      ],
+      "Machined nickel": [
+        10006710,
+        82,
+        176,
+        0,
+        0
+      ],
+      "Baked enamel • petroleum": [
+        4221049,
+        102,
+        92,
+        0,
+        0
+      ],
+      "Warm porcelain": [
+        15131341,
+        115,
+        43,
+        0,
+        0
+      ]
+    }
+  }
+]
